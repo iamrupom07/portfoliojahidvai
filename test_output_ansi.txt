@@ -1,0 +1,181 @@
+✖ renders development preview metadata (107.5752ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 187.6909
+
+✖ failing tests:
+
+test at tests\rendered-html.test.mjs:7:1
+✖ renders development preview metadata (107.5752ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /<meta(?=[^>]*\bname=["']codex-preview["'])(?=[^>]*\bcontent=["']development["'])[^>]*>/i. Input:
+  
+  '<!DOCTYPE html><html lang="en" class="__variable_outfit_1yyfdtb __variable_plus_jakarta_sans_1qieycr"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" imageSrcSet="/images/jahidul-profile.png 640w, /images/jahidul-profile.png 750w, /images/jahidul-profile.png 828w, /images/jahidul-profile.png 1080w, /images/jahidul-profile.png 1200w, /images/jahidul-profile.png 1920w" imageSizes="(max-width: 900px) 82vw, 46vw" fetchPriority="high"/><link rel="stylesheet" href="/assets/index-kyHK2KSM.css" data-rsc-css-href="/assets/index-kyHK2KSM.css" data-precedence="vite-rsc/importer-resources"/><link rel="modulepreload" href="/assets/layout-segment-context-z1HQnqcd.js" crossorigin=""/><link rel="modulepreload" href="/assets/rolldown-runtime-S-ySWqyJ.js" crossorigin=""/><link rel="modulepreload" href="/assets/index-27hgEWc2.js" crossorigin=""/><link rel="modulepreload" href="/assets/framework-DjPHiq1u.js" crossorigin=""/><link rel="modulepreload" href="/assets/Header-Cldb45ZA.js" crossorigin=""/><link rel="modulepreload" href="/assets/site-CUJ8ohtp.js" crossorigin=""/><link rel="modulepreload" href="/assets/Reveal-DVaW58VG.js" crossorigin=""/><link rel="modulepreload" href="/assets/image-NQPggmMm.js" crossorigin=""/><link rel="modulepreload" href="/assets/Portfolio-pwn3ytka.js" crossorigin=""/><link rel="modulepreload" href="/assets/link-gTi1_7L8.js" crossorigin=""/><title>Md. Jahidul Islam | Designer &amp; Marketing Specialist</title><meta name="description" content="Personal portfolio of Md. Jahidul Islam, a creative graphic designer and marketing specialist helping businesses stand out and grow."/><meta name="keywords" content="graphic designer,social media marketer,Facebook ads,Instagram growth,Md. Jahidul Islam"/><link rel="shortcut icon" href="/favicon.svg"/><link rel="icon" href="/favicon.svg"/><meta name="theme-color" content="#f4ebdd"/><script>self.__VINEXT_RSC_PARAMS__={}</script><script>self.__VINEXT_RSC_NAV__={"pathname":"/","searchParams":[]}</script><link rel="modulepreload" href="/assets/index-27hgEWc2.js" />\n' +
+    '<style data-vinext-fonts>/* latin-ext */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Outfit';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 300;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-f37fa50e.woff2) format('woff2');\n" +
+    '  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n' +
+    '}\n' +
+    '/* latin */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Outfit';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 300;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-c8e7a734.woff2) format('woff2');\n" +
+    '  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n' +
+    '}\n' +
+    '/* latin-ext */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Outfit';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 400;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-f37fa50e.woff2) format('woff2');\n" +
+    '  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n' +
+    '}\n' +
+    '/* latin */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Outfit';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 400;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-c8e7a734.woff2) format('woff2');\n" +
+    '  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n' +
+    '}\n' +
+    '/* latin-ext */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Outfit';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 500;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-f37fa50e.woff2) format('woff2');\n" +
+    '  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n' +
+    '}\n' +
+    '/* latin */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Outfit';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 500;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-c8e7a734.woff2) format('woff2');\n" +
+    '  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n' +
+    '}\n' +
+    '/* latin-ext */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Outfit';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 700;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-f37fa50e.woff2) format('woff2');\n" +
+    '  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n' +
+    '}\n' +
+    '/* latin */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Outfit';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 700;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-c8e7a734.woff2) format('woff2');\n" +
+    '  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n' +
+    '}\n' +
+    '/* latin-ext */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Outfit';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 900;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-f37fa50e.woff2) format('woff2');\n" +
+    '  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n' +
+    '}\n' +
+    '/* latin */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Outfit';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 900;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-c8e7a734.woff2) format('woff2');\n" +
+    '  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n' +
+    '}\n' +
+    '\n' +
+    ".__font_outfit_1yyfdtb { font-family: 'Outfit', sans-serif; }\n" +
+    '\n' +
+    ".__variable_outfit_1yyfdtb { --font-outfit: 'Outfit', sans-serif; }\n" +
+    '\n' +
+    '/* cyrillic-ext */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Plus Jakarta Sans';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 400;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-9b76284e.woff2) format('woff2');\n" +
+    '  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n' +
+    '}\n' +
+    '/* vietnamese */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Plus Jakarta Sans';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 400;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-35af93a0.woff2) format('woff2');\n" +
+    '  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n' +
+    '}\n' +
+    '/* latin-ext */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Plus Jakarta Sans';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 400;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-305d441d.woff2) format('woff2');\n" +
+    '  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n' +
+    '}\n' +
+    '/* latin */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Plus Jakarta Sans';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 400;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-be25729b.woff2) format('woff2');\n" +
+    '  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n' +
+    '}\n' +
+    '/* cyrillic-ext */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Plus Jakarta Sans';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 500;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-9b76284e.woff2) format('woff2');\n" +
+    '  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n' +
+    '}\n' +
+    '/* vietnamese */\n' +
+    '@font-face {\n' +
+    "  font-family: 'Plus Jakarta Sans';\n" +
+    '  font-style: normal;\n' +
+    '  font-weight: 500;\n' +
+    '  font-display: swap;\n' +
+    "  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-35af93a0.woff2) format('woff2');\n" +
+    '  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n' +
+    '}\n' +
+    '/* latin-ext */\n' +
+    '@font-face {\n' +
+    '  font-family'... 33777 more characters
+  
+      at TestContext.<anonymous> (file:///C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/tests/rendered-html.test.mjs:32:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1208:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: `<!DOCTYPE html><html lang="en" class="__variable_outfit_1yyfdtb __variable_plus_jakarta_sans_1qieycr"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" imageSrcSet="/images/jahidul-profile.png 640w, /images/jahidul-profile.png 750w, /images/jahidul-profile.png 828w, /images/jahidul-profile.png 1080w, /images/jahidul-profile.png 1200w, /images/jahidul-profile.png 1920w" imageSizes="(max-width: 900px) 82vw, 46vw" fetchPriority="high"/><link rel="stylesheet" href="/assets/index-kyHK2KSM.css" data-rsc-css-href="/assets/index-kyHK2KSM.css" data-precedence="vite-rsc/importer-resources"/><link rel="modulepreload" href="/assets/layout-segment-context-z1HQnqcd.js" crossorigin=""/><link rel="modulepreload" href="/assets/rolldown-runtime-S-ySWqyJ.js" crossorigin=""/><link rel="modulepreload" href="/assets/index-27hgEWc2.js" crossorigin=""/><link rel="modulepreload" href="/assets/framework-DjPHiq1u.js" crossorigin=""/><link rel="modulepreload" href="/assets/Header-Cldb45ZA.js" crossorigin=""/><link rel="modulepreload" href="/assets/site-CUJ8ohtp.js" crossorigin=""/><link rel="modulepreload" href="/assets/Reveal-DVaW58VG.js" crossorigin=""/><link rel="modulepreload" href="/assets/image-NQPggmMm.js" crossorigin=""/><link rel="modulepreload" href="/assets/Portfolio-pwn3ytka.js" crossorigin=""/><link rel="modulepreload" href="/assets/link-gTi1_7L8.js" crossorigin=""/><title>Md. Jahidul Islam | Designer &amp; Marketing Specialist</title><meta name="description" content="Personal portfolio of Md. Jahidul Islam, a creative graphic designer and marketing specialist helping businesses stand out and grow."/><meta name="keywords" content="graphic designer,social media marketer,Facebook ads,Instagram growth,Md. Jahidul Islam"/><link rel="shortcut icon" href="/favicon.svg"/><link rel="icon" href="/favicon.svg"/><meta name="theme-color" content="#f4ebdd"/><script>self.__VINEXT_RSC_PARAMS__={}</script><script>self.__VINEXT_RSC_NAV__={"pathname":"/","searchParams":[]}</script><link rel="modulepreload" href="/assets/index-27hgEWc2.js" />\n<style data-vinext-fonts>/* latin-ext */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-f37fa50e.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n/* latin */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-c8e7a734.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n/* latin-ext */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-f37fa50e.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n/* latin */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-c8e7a734.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n/* latin-ext */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-f37fa50e.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n/* latin */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-c8e7a734.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n/* latin-ext */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-f37fa50e.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n/* latin */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-c8e7a734.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n/* latin-ext */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 900;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-f37fa50e.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n/* latin */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 900;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/outfit-95e68009d420/outfit-c8e7a734.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n.__font_outfit_1yyfdtb { font-family: 'Outfit', sans-serif; }\n\n.__variable_outfit_1yyfdtb { --font-outfit: 'Outfit', sans-serif; }\n\n/* cyrillic-ext */\n@font-face {\n  font-family: 'Plus Jakarta Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-9b76284e.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n/* vietnamese */\n@font-face {\n  font-family: 'Plus Jakarta Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-35af93a0.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n/* latin-ext */\n@font-face {\n  font-family: 'Plus Jakarta Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-305d441d.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n/* latin */\n@font-face {\n  font-family: 'Plus Jakarta Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-be25729b.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n/* cyrillic-ext */\n@font-face {\n  font-family: 'Plus Jakarta Sans';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-9b76284e.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n/* vietnamese */\n@font-face {\n  font-family: 'Plus Jakarta Sans';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(C:/Users/saidu/Downloads/jahidul-spark-portfolio-nextjs/jahidul-spark-portfolio/.vinext/fonts/plus-jakarta-sans-31a15fd7aedb/plus-jakarta-sans-35af93a0.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n/* latin-ext */\n@font-face {\n  font-family`... 33777 more characters,
+    expected: /<meta(?=[^>]*\bname=["']codex-preview["'])(?=[^>]*\bcontent=["']development["'])[^>]*>/i,
+    operator: 'match',
+    diff: 'simple'
+  }
